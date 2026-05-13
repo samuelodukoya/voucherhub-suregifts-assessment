@@ -57,6 +57,30 @@ Password: Password1@
 
 The login screen is prefilled with the assessment account for faster testing. Authentication still goes through the VoucherHub login endpoint and stores the returned token securely.
 
+## Screenshots
+
+Voucher code, PIN, and serial values are redacted in the public screenshots.
+
+| Onboarding | Login | Catalogue |
+| --- | --- | --- |
+| <img src="docs/screenshots/onboarding.png" width="220" alt="Onboarding screen" /> | <img src="docs/screenshots/login.png" width="220" alt="Login screen" /> | <img src="docs/screenshots/catalog.png" width="220" alt="Product catalogue screen" /> |
+
+| Product Detail | Cart | Empty Cart |
+| --- | --- | --- |
+| <img src="docs/screenshots/product-detail.png" width="220" alt="Product detail screen" /> | <img src="docs/screenshots/cart.png" width="220" alt="Cart screen with item" /> | <img src="docs/screenshots/cart-empty.png" width="220" alt="Empty cart screen" /> |
+
+| Checkout Result | Orders | Order Detail |
+| --- | --- | --- |
+| <img src="docs/screenshots/checkout-result.png" width="220" alt="Checkout result screen" /> | <img src="docs/screenshots/orders.png" width="220" alt="Order history screen" /> | <img src="docs/screenshots/order-detail.png" width="220" alt="Order detail screen" /> |
+
+| Vouchers | Voucher Detail | Voucher Operations |
+| --- | --- | --- |
+| <img src="docs/screenshots/vouchers.png" width="220" alt="Voucher list screen" /> | <img src="docs/screenshots/voucher-detail.png" width="220" alt="Voucher detail screen" /> | <img src="docs/screenshots/voucher-operations.png" width="220" alt="Voucher operations screen" /> |
+
+| Profile | Logout |
+| --- | --- |
+| <img src="docs/screenshots/profile.png" width="220" alt="Profile screen" /> | <img src="docs/screenshots/logout-dialog.png" width="220" alt="Logout confirmation dialog" /> |
+
 ## Architecture
 
 The app is organized into three main areas:
@@ -171,4 +195,3 @@ The prepared submission package is in:
 ```text
 submission_package
 ```
-
