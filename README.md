@@ -59,8 +59,6 @@ The login screen is prefilled with the assessment account for faster testing. Au
 
 ## Screenshots
 
-Voucher code, PIN, and serial values are redacted in the public screenshots.
-
 | Onboarding | Login | Catalogue |
 | --- | --- | --- |
 | <img src="docs/screenshots/onboarding.png" width="220" alt="Onboarding screen" /> | <img src="docs/screenshots/login.png" width="220" alt="Login screen" /> | <img src="docs/screenshots/catalog.png" width="220" alt="Product catalogue screen" /> |
