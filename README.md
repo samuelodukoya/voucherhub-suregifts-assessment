@@ -40,6 +40,10 @@ APK output:
 build/app/outputs/flutter-apk/app-release.apk
 ```
 
+Download APK:
+
+[voucherhub-suregifts-assessment-release.apk](https://drive.google.com/file/d/16vt2PAOxzib2TtnY7mfsFm8CPpAs5hth/view?usp=share_link)
+
 Validate iOS build:
 
 ```bash

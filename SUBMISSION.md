@@ -180,6 +180,12 @@ Release APK:
 submission_package/app-release.apk
 ```
 
+APK download:
+
+```text
+https://drive.google.com/file/d/16vt2PAOxzib2TtnY7mfsFm8CPpAs5hth/view?usp=share_link
+```
+
 The APK can also be rebuilt with:
 
 ```bash
@@ -288,4 +294,3 @@ suregifts_source.zip
 screenshots/
 artifacts/
 ```
-
